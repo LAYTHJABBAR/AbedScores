@@ -1,0 +1,8 @@
+build/
+playstore/build/
+*.apk
+*.aab
+*.idsig
+*.keystore
+KEYSTORE-KEEP-SAFE.txt
+playstore/KEYSTORE-KEEP-SAFE.txt
